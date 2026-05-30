@@ -1,0 +1,90 @@
+{
+  "trips": [
+    {
+      "id": 1,
+      "title": "京都の春旅行",
+      "destination": "京都, 日本",
+      "startDate": "2026-03-20",
+      "endDate": "2026-03-24",
+      "description": "",
+      "coverImage": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600",
+      "tags": ["日本", "文化", "桜", "寺社仏閣"]
+    },
+    {
+      "id": 2,
+      "title": "沖縄サマートリップ",
+      "destination": "沖縄, 日本",
+      "startDate": "2025-07-15",
+      "endDate": "2025-07-20",
+      "description": "夏の沖縄旅行。",
+      "coverImage": "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=600",
+      "tags": ["ビーチ", "海", "リゾート", "シュノーケリング"]
+    },
+    {
+      "id": 3,
+      "title": "北海道スキー旅行",
+      "destination": "ニセコ, 北海道",
+      "startDate": "2026-01-10",
+      "endDate": "2026-01-14",
+      "description": "",
+      "coverImage": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=600",
+      "tags": ["スキー", "雪", "冬", "アクティビティ"]
+    }
+  ],
+  "memories": [
+    {
+      "id": 1,
+      "tripId": 1,
+      "title": "金閣寺の朝",
+      "description": "金色だった",
+      "date": "2025-03-21",
+      "imageUrl": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=400",
+      "tags": ["寺院", "金閣寺", "朝"]
+    },
+    {
+      "id": 2,
+      "tripId": 1,
+      "title": "伏見稲荷の千本鳥居",
+      "description": "",
+      "date": "2024-03-22",
+      "imageUrl": "https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?w=400",
+      "tags": ["神社", "鳥居", "夕暮れ"]
+    },
+    {
+      "id": 3,
+      "tripId": 1,
+      "title": "嵐山の竹林",
+      "description": "。",
+      "date": "2024-03-23",
+      "imageUrl": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=400",
+      "tags": ["竹林", "嵐山", "自然"]
+    },
+    {
+      "id": 4,
+      "tripId": 2,
+      "title": "古宇利島のビーチ",
+      "description": "。",
+      "date": "2024-07-16",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400",
+      "tags": ["ビーチ", "シュノーケリング", "海"]
+    },
+    {
+      "id": 5,
+      "tripId": 2,
+      "title": "美ら海水族館",
+      "description": "。",
+      "date": "2024-07-17",
+      "imageUrl": "https://images.unsplash.com/photo-1498623116890-37e912163d5d?w=400",
+      "tags": ["水族館", "ジンベエザメ"]
+    },
+    {
+      "id": 6,
+      "tripId": 3,
+      "title": "ニセコの新雪",
+      "description": "",
+      "date": "2024-01-11",
+      "imageUrl": "https://images.unsplash.com/photo-1605540436563-5bca919ae766?w=400",
+      "tags": ["スキー", "パウダースノー", "北海道"]
+    }
+  ]
+}

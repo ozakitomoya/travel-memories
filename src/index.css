@@ -1,0 +1,21 @@
+/*
+ * @概要 グローバルCSSリセット
+ * @責務 ブラウザデフォルトスタイルをリセットし、MUIが適切に動作する基盤を整える
+ * @補足 MUIのCssBaselineと組み合わせて使用する
+ */
+
+/* ボックスサイジングをborder-boxに統一 */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* マージン・パディングのリセット */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Reactアプリのルート要素 */
+#root {
+  min-height: 100vh;
+}
